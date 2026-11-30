@@ -30,7 +30,7 @@ Nombre oficial: Cañitas Maite Restaurante (también «Cañitas Maite Málaga»;
 - [La carta](https://canitasmalaga.com/carta/): carta completa con precios de los dos espacios
 - [Preguntas frecuentes](https://canitasmalaga.com/preguntas-frecuentes/): preguntas frecuentes: horario, reservas, precios, cómo llegar
 - [Reservar mesa](https://canitasmalaga.com/reservas/): reservar mesa online
-- [Grupos y eventos](https://canitasmalaga.com/grupos-y-eventos/): grupos de 8 o más, comedor privado y eventos
+- [Grupos y eventos](https://canitasmalaga.com/grupos-y-eventos/): grupos de 9 o más, comedor privado y eventos
 - [El proyecto](https://canitasmalaga.com/el-proyecto/): la historia de los chefs y de Cañitas Maite
 - [Desayunos y brunch](https://canitasmalaga.com/desayunos-brunch-malaga/): desayuno y brunch de productores locales, abierto a quien no se aloja en el hotel
 - [Eventos de empresa](https://canitasmalaga.com/eventos-empresa-malaga/): eventos de empresa: rooftop, salas interiores, cócteles, coffee breaks y cenas de gala
@@ -54,7 +54,7 @@ Nombre oficial: Cañitas Maite Restaurante (también «Cañitas Maite Málaga»;
 - [The menu](https://canitasmalaga.com/en/menu/): full menus with prices for both venues
 - [FAQ](https://canitasmalaga.com/en/faq/): FAQ: opening hours, bookings, prices, directions
 - [Book a table](https://canitasmalaga.com/en/book-a-table/): book a table online
-- [Groups & events](https://canitasmalaga.com/en/groups-and-events/): groups of 8+, private dining room and events
+- [Groups & events](https://canitasmalaga.com/en/groups-and-events/): groups of 9+, private dining room and events
 - [Our story](https://canitasmalaga.com/en/our-story/): the chefs and the Cañitas Maite story
 - [Breakfast & brunch](https://canitasmalaga.com/en/breakfast-brunch-malaga/): local-producer breakfast and brunch, open to non-guests
 - [Corporate events](https://canitasmalaga.com/en/corporate-events-malaga/): corporate events: rooftop, indoor rooms, cocktails, coffee breaks and gala dinners

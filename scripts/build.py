@@ -258,7 +258,7 @@ def header(c):
         (t("Reservas y cartas", "Bookings & menus"), [
             ("reservas", "Reservar mesa", "Book a table"),
             ("carta", "La carta y los menús", "Menus"),
-            ("grupos", "Grupos de 8 o más", "Groups of 8 or more"),
+            ("grupos", "Grupos de 9 o más", "Groups of 9 or more"),
         ]),
         (t("La casa", "About us"), [
             ("proyecto", "El proyecto", "Our story"),
@@ -396,7 +396,7 @@ def footer(c):
     <div class="footer-col">
       <h2 class="footer-col-title">{t('Información', 'Information')}</h2>
       <a href="{c.link('proyecto')}">{t('El proyecto', 'Our story')}</a>
-      <a href="{c.link('grupos')}">{t('Grupos de 8 o más', 'Groups of 8 or more')}</a>
+      <a href="{c.link('grupos')}">{t('Grupos de 9 o más', 'Groups of 9 or more')}</a>
       <a href="{c.link('bonos')}">{t('Bonos regalo', 'Gift vouchers')}</a>
       <a href="{c.link('faq')}">{t('Preguntas frecuentes', 'FAQ')}</a>
       <a href="{c.link('contacto')}">{t('Contacto y cómo llegar', 'Contact & directions')}</a>
@@ -993,7 +993,7 @@ def _pages_md(lang, base):
         ("carta", t("carta completa con precios de los dos espacios", "full menus with prices for both venues")),
         ("faq", t("preguntas frecuentes: horario, reservas, precios, cómo llegar", "FAQ: opening hours, bookings, prices, directions")),
         ("reservas", t("reservar mesa online", "book a table online")),
-        ("grupos", t("grupos de 8 o más, comedor privado y eventos", "groups of 8+, private dining room and events")),
+        ("grupos", t("grupos de 9 o más, comedor privado y eventos", "groups of 9+, private dining room and events")),
         ("proyecto", t("la historia de los chefs y de Cañitas Maite", "the chefs and the Cañitas Maite story")),
         ("desayunos", t("desayuno y brunch de productores locales, abierto a quien no se aloja en el hotel", "local-producer breakfast and brunch, open to non-guests")),
         ("eventos", t("eventos de empresa: rooftop, salas interiores, cócteles, coffee breaks y cenas de gala", "corporate events: rooftop, indoor rooms, cocktails, coffee breaks and gala dinners")),

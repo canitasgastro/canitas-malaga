@@ -108,9 +108,9 @@ def faq_items(c):
         (t("¿Puede subir cualquiera a Cañitas al Fresco? ¿Y la piscina?", "Can anyone go up to Cañitas al Fresco? What about the pool?"),
          t("Sí: el rooftop bar Cañitas al Fresco está abierto a todo el público, sin reserva. La piscina de la azotea es exclusiva para los huéspedes del hotel ME Málaga.",
            "Yes: the Cañitas al Fresco rooftop bar is open to everyone, with no booking needed. The rooftop pool is reserved for ME Málaga hotel guests.")),
-        (t("Somos un grupo de 8 personas o más, ¿cómo funciona?", "We are a group of 8 or more. How does it work?"),
-         t(f'Las mesas de 8 comensales o más cuentan con un servicio exclusivo de menú cerrado, sin carta libre. Escríbenos con antelación para organizar el menú del grupo; tienes toda la información en <a href="{c.link("grupos")}">Grupos y eventos</a>.',
-           f'Tables of 8 or more guests are served an exclusive set menu instead of the à la carte menu. Please get in touch in advance so we can plan your group menu; you will find all the details on <a href="{c.link("grupos")}">Groups & events</a>.')),
+        (t("Somos un grupo de 9 personas o más, ¿cómo funciona?", "We are a group of 9 or more. How does it work?"),
+         t(f'Las mesas de 9 comensales o más cuentan con un servicio exclusivo de menú cerrado, sin carta libre. Escríbenos con antelación para organizar el menú del grupo; tienes toda la información en <a href="{c.link("grupos")}">Grupos y eventos</a>.',
+           f'Tables of 9 or more guests are served an exclusive set menu instead of the à la carte menu. Please get in touch in advance so we can plan your group menu; you will find all the details on <a href="{c.link("grupos")}">Groups & events</a>.')),
         (t("¿Dónde está exactamente?", "Where exactly are you?"),
          t("En el Hotel ME Málaga by Meliá, Calle Victoria, 6, 29012 Málaga, en pleno Distrito Centro. A un minuto a pie de la Plaza de la Merced y a pocos minutos de la Alcazaba, el Museo Picasso Málaga y la Catedral.",
            "At ME Málaga by Meliá, Calle Victoria, 6, 29012 Málaga, right in the city centre. A one-minute walk from Plaza de la Merced and a few minutes from the Alcazaba, the Picasso Museum Málaga and the Cathedral.")),
@@ -484,7 +484,7 @@ def maite(c):
   </section>
 
 {cta_band(c, t('Reserva tu mesa en Cañitas Maite Restaurante', 'Book your table at Cañitas Maite Restaurante'),
-          t('Elige día, hora y número de comensales y recibe la confirmación al momento. Para grupos de 8 o más, escríbenos.', 'Choose the day, time and number of guests and get instant confirmation. For groups of 8 or more, please email us.'),
+          t('Elige día, hora y número de comensales y recibe la confirmación al momento. Para grupos de 9 o más, escríbenos.', 'Choose the day, time and number of guests and get instant confirmation. For groups of 9 or more, please email us.'),
           f'<a class="btn btn-primary-light" href="{c.link("reservas")}">{t("Reservar mesa", "Book a table")}</a><a class="btn btn-ghost-light" href="{c.link("carta", anchor="menus")}">{t("Ver menús", "Set menus")}</a><a class="btn btn-ghost-light" href="{c.link("grupos")}">{t("Grupos y eventos", "Groups & events")}</a>')}"""
     return dict(
         nav_title="Cañitas Maite Restaurante",
@@ -688,7 +688,7 @@ def reservas(c):
           {c.img("canitas-malaga-comedor-privado-horizontal", sizes="(max-width: 900px) 92vw, 40vw")}
         </div>
         <ul class="reserve-notes">
-          <li><span>{t('Grupos de 8 o más', 'Groups of 8 or more')}</span><small>{t('Servicio exclusivo de menú cerrado.', 'Exclusive set menu service.')} <a href="{c.link('grupos')}">{t('Escríbenos con antelación', 'Please contact us in advance')}</a>.</small></li>
+          <li><span>{t('Grupos de 9 o más', 'Groups of 9 or more')}</span><small>{t('Servicio exclusivo de menú cerrado.', 'Exclusive set menu service.')} <a href="{c.link('grupos')}">{t('Escríbenos con antelación', 'Please contact us in advance')}</a>.</small></li>
           <li><span>{t('Horario', 'Opening hours')}</span><small>{hours_text(c.lang, 'maite')}.</small></li>
           <li><span>Cañitas al Fresco</span><small>{t('La azotea no admite reservas: el acceso es por orden de llegada.', 'The rooftop does not take reservations: entry is first come, first served.')}</small></li>
           <li><span>{t('Antes de venir', 'Before you come')}</span><small><a href="{c.link('carta', anchor='canitas-malaga')}">{t('Consulta la carta', 'See the menu')}</a> · <a href="{c.link('carta', anchor='menus')}">{t('los menús', 'the set menus')}</a></small></li>
@@ -739,11 +739,11 @@ def grupos(c):
   <section class="section">
     <div class="section-inner split">
       <div>
-        <p class="eyebrow eyebrow-dark">{t('Mesas de 8 o más', 'Tables of 8 or more')}</p>
+        <p class="eyebrow eyebrow-dark">{t('Mesas de 9 o más', 'Tables of 9 or more')}</p>
         <h2 class="section-title">{t('Un menú cerrado pensado para tu grupo', 'A set menu designed for your group')}</h2>
       </div>
       <div class="prose">
-        <p>{t('Las mesas de 8 comensales o más cuentan con un servicio exclusivo de menú cerrado, sin carta libre, para que todo el grupo disfrute de lo mejor de la casa al mismo ritmo.', 'Tables of 8 or more guests enjoy an exclusive set menu instead of the à la carte menu, so the whole group can enjoy the best of the house at the same pace.')}</p>
+        <p>{t('Las mesas de 9 comensales o más cuentan con un servicio exclusivo de menú cerrado, sin carta libre, para que todo el grupo disfrute de lo mejor de la casa al mismo ritmo.', 'Tables of 9 or more guests enjoy an exclusive set menu instead of the à la carte menu, so the whole group can enjoy the best of the house at the same pace.')}</p>
         <p>{t('Cuéntanos la fecha, el número de personas y qué celebráis, y te enviaremos nuestras propuestas de menú.', 'Tell us the date, the number of guests and what you are celebrating, and we will send you our menu proposals.')}</p>
       </div>
     </div>
@@ -941,7 +941,7 @@ def contacto(c):
         </article>
         <article class="info-card">
           <h2>{t('Grupos y eventos', 'Groups & events')}</h2>
-          <p>{t('Para mesas de 8 o más, comedor privado y eventos, escríbenos.', 'For tables of 8 or more, the private dining room and events, email us.')}</p>
+          <p>{t('Para mesas de 9 o más, comedor privado y eventos, escríbenos.', 'For tables of 9 or more, the private dining room and events, email us.')}</p>
           <a class="detail-more" href="{c.link('grupos')}">{t('Más información', 'Find out more')} →</a>
         </article>
         <article class="info-card brand-fresco">

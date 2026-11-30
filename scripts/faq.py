@@ -71,8 +71,8 @@ def faq_groups(c):
              t("Es lo recomendable, sobre todo para cenar y en fin de semana. Sin reserva te atenderemos si hay mesa libre.",
                "It is recommended, especially for dinner and at weekends. Without a booking we will seat you if a table is free.")),
             (t("Somos un grupo grande, ¿qué opciones hay?", "We are a large group. What are the options?"),
-             t(f'Las mesas de 8 personas o más tienen menú cerrado y hay un comedor privado con una sola mesa en la última planta. Escríbenos a {EMAIL} o mira <a href="{c.link("grupos")}">Grupos y eventos</a>.',
-               f'Tables of 8 or more have a set menu, and there is a private dining room with a single table on the top floor. Email {EMAIL} or see <a href="{c.link("grupos")}">Groups & events</a>.')),
+             t(f'Las mesas de 9 personas o más tienen menú cerrado y hay un comedor privado con una sola mesa en la última planta. Escríbenos a {EMAIL} o mira <a href="{c.link("grupos")}">Grupos y eventos</a>.',
+               f'Tables of 9 or more have a set menu, and there is a private dining room with a single table on the top floor. Email {EMAIL} or see <a href="{c.link("grupos")}">Groups & events</a>.')),
         ]),
         (t("Carta y precios", "Menu and prices"), [
             (t("¿Cuánto cuesta comer en Cañitas Maite Restaurante?", "How much does it cost to eat at Cañitas Maite Restaurante?"),
