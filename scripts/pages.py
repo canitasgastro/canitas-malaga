@@ -435,7 +435,7 @@ def maite(c):
       <div class="section-head">
         <p class="eyebrow eyebrow-dark">{t('Menús para compartir', 'Sharing menus')}</p>
         <h2 class="section-title">{t('Menú Hits y Menú Classics', 'Hits Menu and Classics Menu')}</h2>
-        <p class="section-intro">{t('Dos formas de probar la casa, todo al centro de la mesa. También puedes pedir a la carta.', 'Two ways to taste the house, everything served to share. You can also order à la carte.')}</p>
+        <p class="section-intro">{t('Dos formas de probar la casa: entrantes para compartir y principal a elegir. También puedes pedir a la carta.', 'Two ways to taste the house: starters to share and a main course of your choice. You can also order à la carte.')}</p>
       </div>
       <div class="set-menus">
 {menus}
@@ -607,7 +607,7 @@ def carta(c):
         <div>
           <p class="eyebrow eyebrow-dark">{t('Cañitas Maite Restaurante · Última planta', 'Cañitas Maite Restaurante · Top floor')}</p>
           <h2 class="section-title" id="menus"><span class="menu-part-index">01</span>{t('Menús para compartir', 'Sharing set menus')}</h2>
-          <p class="section-intro">{t('Precio cerrado por persona, todo al centro de la mesa. Del más sencillo al más completo.', 'Fixed price per person, everything served to share. From the simplest to the fullest.')}</p>
+          <p class="section-intro">{t('Precio cerrado por persona: entrantes para compartir, principal a elegir y postre. Del más sencillo al más completo.', 'Fixed price per person: starters to share, a main course of your choice and dessert. From the simplest to the fullest.')}</p>
         </div>
         <div class="menu-block-actions">
           {menu_lang(c, "maite")}
