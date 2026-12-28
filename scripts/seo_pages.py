@@ -16,6 +16,7 @@ internacional, sin carta ni precios.
 from build import EMAIL, MAPS, PHONE, PHONE_TEL, fresco_ld, page_hero, restaurant_ld
 from landings import facts, faq_block, faq_ld, split
 from pages import cta_band, gallery, mailto
+from shop_data import SHOP_LIVE, breakfast_gift_answer
 
 # Texto de cada enlace (para los bloques de enlaces relacionados)
 LABEL = {
@@ -258,8 +259,7 @@ def hotelbreakfast(c):
         (t("¿Se puede pagar con puntos MeliáRewards?", "Can I pay with MeliáRewards points?"),
          t("Sí, el desayuno se puede pagar con puntos MeliáRewards.", "Yes, breakfast can be paid with MeliáRewards points.")),
         (t("¿Se puede regalar?", "Can I give it as a gift?"),
-         t(f'Sí: hay tarjeta regalo de desayuno para dos. Mira <a href="{c.link("bonos")}">Bonos regalo</a>.',
-           f'Yes: there is a breakfast gift card for two. See <a href="{c.link("bonos")}">Gift vouchers</a>.')),
+         breakfast_gift_answer(c)),
     ]
     return build_page(
         c, "desayunos", name,
@@ -276,7 +276,7 @@ def hotelbreakfast(c):
         ]),
         [(t("Hotel", "Hotel"), "ME Málaga by Meliá, 5*"), (t("Para", "For"), t("huéspedes y no huéspedes.", "guests and non-guests alike.")),
          ("MeliáRewards", t("puedes pagar con puntos.", "you can pay with points.")),
-         (t("Regalo", "Gift"), t("tarjeta regalo de desayuno para dos.", "breakfast gift card for two."))],
+         (t("Regalo", "Gift"), t("bono regalo de desayuno.", "breakfast gift voucher.") if SHOP_LIVE else t("tarjeta regalo de desayuno para dos.", "breakfast gift card for two."))],
         (t("El buffet", "The buffet"), t("Lo que te espera", "What awaits you")), BUFFET(c),
         [("desayuno-buffet-productores-locales-malaga", t("El buffet de desayuno", "The breakfast buffet")),
          ("me-malaga-salon-biblioteca", t("Interior del hotel ME Málaga", "Inside ME Málaga")),

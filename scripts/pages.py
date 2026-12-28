@@ -4,6 +4,7 @@ estructurados de la página."""
 from build import (BOOKING, EMAIL, HOTEL_URL, hours_text, INSTAGRAM, MAPS, PHONE, PHONE_TEL, PREVIEW_URL,
                    breadcrumb_ld, esc, fresco_ld, logo_svg, maite_logo_svg, page_hero, menu_lang, restaurant_ld)
 from menus_data import FRESCO_CARTA, MAITE_CARTA, MAITE_SET_MENUS
+from shop_data import SHOP_LIVE
 
 
 def price(c, n):
@@ -238,27 +239,7 @@ def home(c):
 
 {plans_block(c)}
 
-  <section class="shop" id="tienda" aria-label="{t('Bonos regalo y experiencias', 'Gift vouchers and experiences')}">
-    <div class="section-inner shop-grid">
-      <div class="shop-copy">
-        <p class="eyebrow eyebrow-dark">{t('Tienda online', 'Online shop')}</p>
-        <h2 class="section-title">{t('Regala Cañitas Maite', 'Give Cañitas Maite')}</h2>
-        <p>{t('Tarjetas regalo para dos y experiencias gastronómicas pensadas para compartir: una comida en Cañitas Maite Restaurante, un desayuno de productores o un atardecer en Cañitas al Fresco. Muy pronto podrás comprarlas directamente desde aquí.', 'Gift cards for two and food experiences made for sharing: a meal at Cañitas Maite Restaurante, a local-producer breakfast or a sunset at Cañitas al Fresco. Very soon you will be able to buy them right here.')}</p>
-        <div class="shop-actions">
-          <span class="shop-badge">{t('Próximamente', 'Coming soon')}</span>
-          <a class="detail-more" href="{c.link('bonos')}">{t('Más información', 'Find out more')} →</a>
-        </div>
-      </div>
-      <figure class="shop-mockup">
-        {c.img("tarjeta-regalo-canitas-maite-malaga", sizes="(max-width: 860px) 92vw, 520px")}
-      </figure>
-      <ul class="shop-list">
-        <li><span class="shop-list-index">01</span><div><span class="shop-list-title">{t('Bonos regalo', 'Gift vouchers')}</span><small>{t('Válidos en los dos espacios: Cañitas Maite Restaurante y Cañitas al Fresco.', 'Valid at both venues: Cañitas Maite Restaurante and Cañitas al Fresco.')}</small></div></li>
-        <li><span class="shop-list-index">02</span><div><span class="shop-list-title">{t('Experiencias gastronómicas', 'Food experiences')}</span><small>{t('Menús y maridajes diseñados por Javier Sanz y Juan Sahuquillo.', 'Menus and pairings designed by Javier Sanz and Juan Sahuquillo.')}</small></div></li>
-        <li><span class="shop-list-index">03</span><div><span class="shop-list-title">{t('Envío digital al instante', 'Instant digital delivery')}</span><small>{t('Se reciben por email y se regalan en cualquier ocasión.', 'Delivered by email, ready to give on any occasion.')}</small></div></li>
-      </ul>
-    </div>
-  </section>
+{home_shop(c)}
 
   <section class="project" id="proyecto">
     <div class="section-inner">
@@ -324,6 +305,35 @@ def home(c):
         main=main,
         schema=[site_ld, restaurant_ld(c), fresco_ld(c), faq_ld],
     )
+
+
+def home_shop(c):
+    """Portada: bonos regalo. Con la tienda apagada, «Próximamente»."""
+    if SHOP_LIVE:
+        import shop
+        return shop.home_section(c)
+    t = c.t
+    return f"""  <section class="shop" id="tienda" aria-label="{t('Bonos regalo y experiencias', 'Gift vouchers and experiences')}">
+    <div class="section-inner shop-grid">
+      <div class="shop-copy">
+        <p class="eyebrow eyebrow-dark">{t('Tienda online', 'Online shop')}</p>
+        <h2 class="section-title">{t('Regala Cañitas Maite', 'Give Cañitas Maite')}</h2>
+        <p>{t('Tarjetas regalo para dos y experiencias gastronómicas pensadas para compartir: una comida en Cañitas Maite Restaurante, un desayuno de productores o un atardecer en Cañitas al Fresco. Muy pronto podrás comprarlas directamente desde aquí.', 'Gift cards for two and food experiences made for sharing: a meal at Cañitas Maite Restaurante, a local-producer breakfast or a sunset at Cañitas al Fresco. Very soon you will be able to buy them right here.')}</p>
+        <div class="shop-actions">
+          <span class="shop-badge">{t('Próximamente', 'Coming soon')}</span>
+          <a class="detail-more" href="{c.link('bonos')}">{t('Más información', 'Find out more')} →</a>
+        </div>
+      </div>
+      <figure class="shop-mockup">
+        {c.img("tarjeta-regalo-canitas-maite-malaga", sizes="(max-width: 860px) 92vw, 520px")}
+      </figure>
+      <ul class="shop-list">
+        <li><span class="shop-list-index">01</span><div><span class="shop-list-title">{t('Bonos regalo', 'Gift vouchers')}</span><small>{t('Válidos en los dos espacios: Cañitas Maite Restaurante y Cañitas al Fresco.', 'Valid at both venues: Cañitas Maite Restaurante and Cañitas al Fresco.')}</small></div></li>
+        <li><span class="shop-list-index">02</span><div><span class="shop-list-title">{t('Experiencias gastronómicas', 'Food experiences')}</span><small>{t('Menús y maridajes diseñados por Javier Sanz y Juan Sahuquillo.', 'Menus and pairings designed by Javier Sanz and Juan Sahuquillo.')}</small></div></li>
+        <li><span class="shop-list-index">03</span><div><span class="shop-list-title">{t('Envío digital al instante', 'Instant digital delivery')}</span><small>{t('Se reciben por email y se regalan en cualquier ocasión.', 'Delivered by email, ready to give on any occasion.')}</small></div></li>
+      </ul>
+    </div>
+  </section>"""
 
 
 def plans_block(c):

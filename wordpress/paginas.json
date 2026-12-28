@@ -502,5 +502,77 @@
   "parent": "en",
   "title": "Terms of purchase (EN)",
   "file": "/Users/pablogarrido/Documents/MIGRACION-MAC/1-Proyectos/canitas-malaga/wordpress/03-paginas/en/terms-of-purchase.html"
+ },
+ {
+  "key": "regalocena",
+  "lang": "es",
+  "path": "/regalar-cena-malaga/",
+  "slug": "regalar-cena-malaga",
+  "parent": "",
+  "title": "Regalar una cena en Málaga",
+  "file": "/Users/pablogarrido/Documents/MIGRACION-MAC/1-Proyectos/canitas-malaga/wordpress/03-paginas/es/regalar-cena-malaga.html"
+ },
+ {
+  "key": "regalocena",
+  "lang": "en",
+  "path": "/en/dinner-gift-malaga/",
+  "slug": "dinner-gift-malaga",
+  "parent": "en",
+  "title": "Dinner gift in Málaga (EN)",
+  "file": "/Users/pablogarrido/Documents/MIGRACION-MAC/1-Proyectos/canitas-malaga/wordpress/03-paginas/en/dinner-gift-malaga.html"
+ },
+ {
+  "key": "regalodesayuno",
+  "lang": "es",
+  "path": "/regalar-desayuno-malaga/",
+  "slug": "regalar-desayuno-malaga",
+  "parent": "",
+  "title": "Regalar un desayuno en Málaga",
+  "file": "/Users/pablogarrido/Documents/MIGRACION-MAC/1-Proyectos/canitas-malaga/wordpress/03-paginas/es/regalar-desayuno-malaga.html"
+ },
+ {
+  "key": "regalodesayuno",
+  "lang": "en",
+  "path": "/en/breakfast-gift-malaga/",
+  "slug": "breakfast-gift-malaga",
+  "parent": "en",
+  "title": "Breakfast gift in Málaga (EN)",
+  "file": "/Users/pablogarrido/Documents/MIGRACION-MAC/1-Proyectos/canitas-malaga/wordpress/03-paginas/en/breakfast-gift-malaga.html"
+ },
+ {
+  "key": "regaloexp",
+  "lang": "es",
+  "path": "/regalar-experiencia-gastronomica-malaga/",
+  "slug": "regalar-experiencia-gastronomica-malaga",
+  "parent": "",
+  "title": "Regalar una experiencia gastronómica",
+  "file": "/Users/pablogarrido/Documents/MIGRACION-MAC/1-Proyectos/canitas-malaga/wordpress/03-paginas/es/regalar-experiencia-gastronomica-malaga.html"
+ },
+ {
+  "key": "regaloexp",
+  "lang": "en",
+  "path": "/en/food-gifts-malaga/",
+  "slug": "food-gifts-malaga",
+  "parent": "en",
+  "title": "Food gifts in Málaga (EN)",
+  "file": "/Users/pablogarrido/Documents/MIGRACION-MAC/1-Proyectos/canitas-malaga/wordpress/03-paginas/en/food-gifts-malaga.html"
+ },
+ {
+  "key": "regaloempresa",
+  "lang": "es",
+  "path": "/regalos-de-empresa-malaga/",
+  "slug": "regalos-de-empresa-malaga",
+  "parent": "",
+  "title": "Regalos de empresa en Málaga",
+  "file": "/Users/pablogarrido/Documents/MIGRACION-MAC/1-Proyectos/canitas-malaga/wordpress/03-paginas/es/regalos-de-empresa-malaga.html"
+ },
+ {
+  "key": "regaloempresa",
+  "lang": "en",
+  "path": "/en/corporate-gifts-malaga/",
+  "slug": "corporate-gifts-malaga",
+  "parent": "en",
+  "title": "Corporate gifts in Málaga (EN)",
+  "file": "/Users/pablogarrido/Documents/MIGRACION-MAC/1-Proyectos/canitas-malaga/wordpress/03-paginas/en/corporate-gifts-malaga.html"
  }
 ]

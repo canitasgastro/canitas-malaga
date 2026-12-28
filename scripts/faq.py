@@ -7,6 +7,7 @@ from build import EMAIL, INSTAGRAM, MAPS, PHONE, breadcrumb_ld, fresco_ld, hours
 from landings import facts
 from menus_data import FRESCO_CARTA, MAITE_CARTA, MAITE_SET_MENUS
 from pages import cta_band, strip_tags
+from shop_data import PRICE_BREAKFAST, PRICE_ONE, PRICE_TWO, SHOP_LIVE, VALID_EN, VALID_ES
 
 
 def price_range(sections):
@@ -33,7 +34,11 @@ def key_facts(c):
         (t("Precios:", "Prices:"), t(f"menús para compartir: {menus} por persona; a la carta, platos de {eur(lo)} a {eur(hi)}. Al Fresco: de {eur(flo)} a {eur(fhi)}.",
                                      f"sharing menus: {menus} per person; à la carte dishes {eur(lo)}–{eur(hi)}. Al Fresco: {eur(flo)}–{eur(fhi)}.")),
         (t("Contacto:", "Contact:"), f"{PHONE} · {EMAIL}"),
-    ]
+    ] + ([
+        (t("Bonos regalo:", "Gift vouchers:"),
+         t(f'restaurante {eur(PRICE_ONE)} por persona o {eur(PRICE_TWO)} para dos (Menú Hits y vino); desayuno {eur(PRICE_BREAKFAST)} por persona. Validez de {VALID_ES}. <a href="{c.link("bonos")}">Compra online</a>.',
+           f'restaurant {eur(PRICE_ONE)} per person or {eur(PRICE_TWO)} for two (Hits Menu and wine); breakfast {eur(PRICE_BREAKFAST)} per person. Valid for {VALID_EN}. <a href="{c.link("bonos")}">Buy online</a>.')),
+    ] if SHOP_LIVE else [])
 
 
 def faq_groups(c):
@@ -92,7 +97,7 @@ def faq_groups(c):
                "Yes. Ask our team for the allergen information and we will tell you the allergens in each dish.")),
             (t("¿Qué se puede pagar con tarjeta?", "Can I pay by card?"),
              t("Sí, se aceptan tarjetas de crédito y débito y pago con el móvil.",
-               "Yes. Both the restaurant and the rooftop are open seven days a week.")),
+               "Yes. We accept credit and debit cards and mobile payments.")),
         ]),
         (t("El rooftop: Cañitas al Fresco", "The rooftop: Cañitas al Fresco"), [
             (t("¿Puede subir cualquiera al rooftop del ME Málaga?", "Can anyone go up to the ME Málaga rooftop?"),
@@ -122,7 +127,14 @@ def faq_groups(c):
              t(f'En Instagram: <a href="{INSTAGRAM}" target="_blank" rel="noopener">@canitas_malaga</a>.',
                f'On Instagram: <a href="{INSTAGRAM}" target="_blank" rel="noopener">@canitas_malaga</a>.')),
         ]),
-    ]
+    ] + gift_group(c)
+
+
+def gift_group(c):
+    if not SHOP_LIVE:
+        return []
+    import shop
+    return [(c.t("Bonos regalo", "Gift vouchers"), shop.gift_faqs(c))]
 
 
 def all_faqs(c):
@@ -160,7 +172,7 @@ def faq_page(c):
   <section class="section section-tint">
     <div class="section-inner">
       <p class="eyebrow eyebrow-dark">{t('En resumen', 'At a glance')}</p>
-      <h2 class="section-title">{t('Cañitas Maite Restaurante en 7 datos', 'Cañitas Maite Restaurante in 7 facts')}</h2>
+      <h2 class="section-title">{t('Cañitas Maite Restaurante en', 'Cañitas Maite Restaurante in')} {len(key_facts(c))} {t('datos', 'facts')}</h2>
       {facts(key_facts(c))}
     </div>
   </section>

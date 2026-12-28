@@ -6,3 +6,8 @@ node_modules/
 # Material fuente sin optimizar (fotos/PDFs originales de la marca).
 # Las versiones optimizadas para la web viven en assets/img y assets/logos.
 /imagenes/
+
+.claude/settings.local.json
+
+# Vista previa de la tienda de bonos (scripts/preview_tienda.sh)
+/preview-tienda/

@@ -20,6 +20,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import media  # noqa: E402
+from shop_data import SHOP_LIVE, SHOP_ROUTES
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -102,6 +103,8 @@ ROUTES = {
     "cookies": ("politica-de-cookies/", "en/cookie-policy/"),
     "condiciones": ("condiciones-de-compra/", "en/terms-of-purchase/"),
 }
+if SHOP_LIVE:
+    ROUTES.update(SHOP_ROUTES)
 LEGAL_KEYS = ("aviso", "privacidad", "cookies", "condiciones")
 
 
@@ -635,6 +638,9 @@ def main():
     builders.update(experiences.PAGES)
     import seo_pages
     builders.update(seo_pages.PAGES)
+    if SHOP_LIVE:
+        import shop
+        builders.update(shop.PAGES)
 
     generated = []
     wp_rows = []
@@ -1013,6 +1019,16 @@ def _pages_md(lang, base):
     ]
     import experiences, faq, landings, pages as pg, seo_pages
     builders = dict(pg.PAGES, **landings.PAGES, **faq.PAGES, **experiences.PAGES, **seo_pages.PAGES)
+    if SHOP_LIVE:
+        import shop
+        builders.update(shop.PAGES)
+        pages += [
+            ("bonos", t("tienda online de bonos regalo: restaurante y desayuno, con precios", "online gift voucher shop: restaurant and breakfast, with prices")),
+            ("regalocena", t("regalar una cena con vino en Málaga", "give a dinner with wine in Málaga")),
+            ("regalodesayuno", t("regalar un desayuno en un hotel de cinco estrellas", "give a breakfast at a five-star hotel")),
+            ("regaloexp", t("ideas de regalo gastronómico por ocasión y presupuesto", "food gift ideas by occasion and budget")),
+            ("regaloempresa", t("bonos regalo para equipos y clientes", "gift vouchers for teams and clients")),
+        ]
     return "\n".join(f"- [{builders[k](Ctx(lang, 'wp', k))['nav_title']}]({base}/{ROUTES[k][i]}): {d}" for k, d in pages)
 
 

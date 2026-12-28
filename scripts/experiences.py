@@ -11,6 +11,7 @@ EVENTOS2_CAÑITASMAITE.pdf y ALFRESCO_EVENTOS.pdf (eventos).
 from build import EMAIL, MAPS, PHONE, PHONE_TEL, breadcrumb_ld, page_hero, restaurant_ld
 from landings import cards, facts, faq_block, faq_ld, split
 from pages import cta_band, gallery, mailto
+from shop_data import SHOP_LIVE, breakfast_gift_answer
 
 
 
@@ -88,8 +89,7 @@ def desayunos(c):
          t("Es un desayuno largo y sin prisa, con buffet de producto y platos calientes al momento: lo que mucha gente busca cuando dice brunch, en pleno centro de Málaga.",
            "It is a long, unhurried breakfast with a produce buffet and hot dishes cooked to order: what many people mean by brunch, right in central Málaga.")),
         (t("¿Se puede regalar?", "Can I give it as a gift?"),
-         t(f'Sí, tenemos tarjeta regalo de desayuno para dos personas. Mira <a href="{c.link("bonos")}">Bonos regalo</a> o escríbenos a {EMAIL}.',
-           f'Yes, there is a breakfast gift card for two. See <a href="{c.link("bonos")}">Gift vouchers</a> or email us at {EMAIL}.')),
+         breakfast_gift_answer(c, or_email=EMAIL)),
         (t("¿Venimos en grupo?", "Coming as a group?"),
          t(f'Escríbenos a <a href="{mailto(subject)}">{EMAIL}</a> o llámanos al {PHONE} y te lo preparamos. Para desayunos de trabajo y coffee breaks, mira <a href="{c.link("eventos")}">Eventos de empresa</a>.',
            f'Email us at <a href="{mailto(subject)}">{EMAIL}</a> or call {PHONE} and we will get it ready. For working breakfasts and coffee breaks, see <a href="{c.link("eventos")}">Corporate events</a>.')),
@@ -122,7 +122,7 @@ def desayunos(c):
         cta_band(c, t("Mañana, desayuno en el centro", "Tomorrow, breakfast in the centre"),
                  t("Te esperamos en el hotel ME Málaga by Meliá, Calle Victoria 6, junto a la Plaza de la Merced.", "See you at ME Málaga by Meliá, Calle Victoria 6, next to Plaza de la Merced."),
                  f'<a class="btn btn-primary-light" href="{MAPS}" target="_blank" rel="noopener">{t("Cómo llegar", "Get directions")} ↗</a>'
-                 f'<a class="btn btn-ghost-light" href="{c.link("bonos")}">{t("Regalar un desayuno", "Give a breakfast")}</a>'),
+                 f'<a class="btn btn-ghost-light" href="{c.link("regalodesayuno" if SHOP_LIVE else "bonos")}">{t("Regalar un desayuno", "Give a breakfast")}</a>'),
     ])
     return dict(
         nav_title=t("Desayunos y brunch", "Breakfast & brunch"),
